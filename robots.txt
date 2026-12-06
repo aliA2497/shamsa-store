@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://shamsa-store70.ali7000you.workers.dev/sitemap.xml
