@@ -66,6 +66,29 @@
   <script src="images.js"></script>
   <script src="affiliate.js"></script>
   <script src="script.js"></script>
+  <script>
+document.addEventListener("DOMContentLoaded", function () {
+  var grid = document.getElementById("grid");
+  if (grid && grid.children.length === 0 && typeof P === "object") {
+    Object.keys(P).forEach(function (cat) {
+      var box = document.createElement("div");
+      box.style.marginBottom = "16px";
+      var title = document.createElement("h3");
+      title.textContent = cat;
+      box.appendChild(title);
+      var list = document.createElement("ul");
+      Object.keys(P[cat]).forEach(function (item) {
+        var li = document.createElement("li");
+        li.textContent = item;
+        list.appendChild(li);
+      });
+      box.appendChild(list);
+      grid.appendChild(box);
+    });
+  }
+});
+    </script>
+  
 </body>
       </html>
       
