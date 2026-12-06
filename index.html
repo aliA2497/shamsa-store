@@ -67,27 +67,46 @@
   <script src="affiliate.js"></script>
   <script src="script.js"></script>
   <script>
-document.addEventListener("DOMContentLoaded", function () {
-  var grid = document.getElementById("grid");
-  if (grid && grid.children.length === 0 && typeof P === "object") {
+window.addEventListener("load", function () {
+  var target = document.querySelector("#products, #grid, main, body");
+  if (!target) return;
+  if (typeof P === "object" && P !== null) {
+    var wrap = document.createElement("div");
+    wrap.id = "shamsa-fallback-catalog";
+    wrap.style.cssText = "padding:16px;margin:16px 0;background:#fff;color:#111;border:1px solid #ddd;border-radius:8px;";
     Object.keys(P).forEach(function (cat) {
       var box = document.createElement("div");
-      box.style.marginBottom = "16px";
-      var title = document.createElement("h3");
-      title.textContent = cat;
-      box.appendChild(title);
-      var list = document.createElement("ul");
-      Object.keys(P[cat]).forEach(function (item) {
-        var li = document.createElement("li");
-        li.textContent = item;
-        list.appendChild(li);
-      });
-      box.appendChild(list);
-      grid.appendChild(box);
+      box.style.marginBottom = "18px";
+      var h = document.createElement("h3");
+      h.textContent = cat;
+      h.style.margin = "0 0 8px 0";
+      box.appendChild(h);
+      var ul = document.createElement("ul");
+      ul.style.cssText = "margin:0;padding-right:20px;";
+      var items = P[cat];
+      if (Array.isArray(items)) {
+        items.forEach(function (it) {
+          var li = document.createElement("li");
+          li.textContent = typeof it === "object" ? (it.name || it.title || JSON.stringify(it)) : it;
+          ul.appendChild(li);
+        });
+      } else if (typeof items === "object" && items !== null) {
+        Object.keys(items).forEach(function (k) {
+          var li = document.createElement("li");
+          li.textContent = k;
+          ul.appendChild(li);
+        });
+      }
+      box.appendChild(ul);
+      wrap.appendChild(box);
     });
+    if (wrap.children.length > 0) {
+      target.appendChild(wrap);
+    }
   }
 });
-    </script>
+  </script>
+  
   
 </body>
       </html>
