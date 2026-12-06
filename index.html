@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Shamsa Store | متجر شمسه</title>
-  <meta name="description" content="متجر شمسه ودليل التسوق والخدمات والروابط المتنوعة." />
+  <title>متجر شمسه | Shamsa Store</title>
+  <meta name="description" content="متجر شمسه للتسوق والمنتجات والروابط والأقسام المتنوعة" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
@@ -15,23 +15,39 @@
         <span class="brand-name">متجر شمسه | Shamsa Store</span>
       </div>
       <nav class="site-nav" aria-label="التنقل الرئيسي">
-        <a href="#products">المنتجات</a>
-        <a href="#guides">أدلة الشراء</a>
-        <a href="#contact">تواصل معنا</a>
+        <a href="#products" data-go="products">المنتجات</a>
+        <a href="#guides" data-go="guides">الأقسام والشعارات</a>
+        <a href="#contact" data-go="contact">تواصل معنا</a>
+        <button type="button" id="dk">عرض سطح المكتب</button>
       </nav>
     </div>
   </header>
 
-  <main id="app" class="container">
+  <div id="ov" class="ov"></div>
+  <aside id="cl" class="drawer">
+    <div id="p11"></div>
+  </aside>
+  <aside id="cr" class="drawer">
+    <div id="rI"></div>
+    <div id="rX"></div>
+  </aside>
+
+  <main id="app">
     <section id="products" class="section">
       <h1>متجر شمسه</h1>
-      <div id="products-container" class="grid"></div>
+      <div id="chips"></div>
+      <div id="ptitle"></div>
+      <div id="grid"></div>
+      <div id="pg"></div>
+      <div id="rhtps"></div>
     </section>
 
     <section id="guides" class="section">
       <h2>الأقسام والشعارات والروابط</h2>
-      <div id="logos-container" class="grid"></div>
-      <div id="images-container" class="grid"></div>
+      <div id="lh"></div>
+      <div id="ca"></div>
+      <div id="logos-container"></div>
+      <div id="images-container"></div>
     </section>
 
     <section id="contact" class="section">
@@ -50,6 +66,6 @@
   <script src="images.js"></script>
   <script src="affiliate.js"></script>
   <script src="script.js"></script>
-  
 </body>
-</html>
+      </html>
+      
