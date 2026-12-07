@@ -1,113 +1,130 @@
-اه<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>متجر شمسه | Shamsa Store</title>
-  <meta name="description" content="متجر شمسه للتسوق والمنتجات والروابط والأقسام المتنوعة" />
-  <link rel="stylesheet" href="style.css" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="google-site-verification" content="NvOyt48rBLGrwnvxj-9Lq8rP8VjIKGNT31De7NtSnJo">
+<title>Shamsa Store | متجر شمسة</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=Cairo:wght@400;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="site-header">
-    <div class="container">
-      <div class="brand">
-        <img src="logo.jpg" alt="شعار متجر شمسه" class="brand-logo" />
-        <span class="brand-name">متجر شمسه | Shamsa Store</span>
-      </div>
-      <nav class="site-nav" aria-label="التنقل الرئيسي">
-        <a href="#products" data-go="products">المنتجات</a>
-        <a href="#guides" data-go="guides">الأقسام والشعارات</a>
-        <a href="#contact" data-go="contact">تواصل معنا</a>
-        <button type="button" id="dk">عرض سطح المكتب</button>
-      </nav>
-    </div>
-  </header>
 
-  <div id="ov" class="ov"></div>
-  <aside id="cl" class="drawer">
-    <div id="p11"></div>
-  </aside>
-  <aside id="cr" class="drawer">
-    <div id="rI"></div>
-    <div id="rX"></div>
-  </aside>
+<div class="hero">
+ <button class="dk" id="dk" type="button">🖥️ عرض سطح المكتب</button>
+ <div class="lang"><button class="lb" id="lb" type="button"><span id="lc">العربية</span> ▾</button><div class="lm" id="lm"></div></div>
+ <img src="https://i.postimg.cc/TwT54msp/logo.jpg" alt="SHAMSA">
+ <div class="clocks" id="clocks"></div>
+</div>
 
-  <main id="app">
-    <section id="products" class="section">
-      <h1>متجر شمسه</h1>
-      <div id="chips"></div>
-      <div id="ptitle"></div>
-      <div id="grid"></div>
-      <div id="pg"></div>
-      <div id="rhtps"></div>
-    </section>
+<header>
+ <span class="sig">Shamsa</span>
+ <nav class="nv">
+  <a href="#products">المنتجات</a>
+  <a href="#guides" id="ng">أدلة الشراء</a>
+  <a href="#contact">تواصل معنا</a>
+  <a href="#" id="nc">🧮 حاسبة الأسعار</a>
+ </nav>
+ <span class="brand">شمسة</span>
+</header>
 
-    <section id="guides" class="section">
-      <h2>الأقسام والشعارات والروابط</h2>
-      <div id="lh"></div>
-      <div id="ca"></div>
-      <div id="logos-container"></div>
-      <div id="images-container"></div>
-    </section>
+<div class="tops">
+ <button class="buy" id="buy" type="button">🛒 اشترِ الآن</button>
+ <form class="ship" id="shipf">
+  <input id="sq" type="search" placeholder="ابحث عن وكيل أو شركة شحن" aria-label="بحث">
+  <select id="se" aria-label="محرك البحث"><option value="g">Google</option><option value="b">Bing</option><option value="d">DuckDuckGo</option></select>
+  <button type="submit">بحث</button>
+ </form>
+</div>
 
-    <section id="contact" class="section">
-      <h2>تواصل معنا</h2>
-      <p>للتواصل والاستفسارات حول متجر شمسه والروابط المتاحة.</p>
-    </section>
-  </main>
+<main id="products">
+ <h2 id="ptitle">المنتجات</h2>
+ <p class="sub2">اختر القسم ثم اضغط على المنتج ليفتح في متجره. السعر تحت كل منتج.</p>
+ <div class="chips" id="chips"></div>
+ <p class="cnt" id="cnt"></p>
+ <div class="grid" id="grid"></div>
+ <div class="pg" id="pg"></div>
 
-  <footer class="site-footer">
-    <div class="container">
-      <p>© 2026 متجر شمسه - جميع الحقوق محفوظة.</p>
-    </div>
-  </footer>
+ <section class="sc">
+  <h3>فيديوهات تسويقية للمنتجات</h3>
+  <div class="vd" id="vd"></div>
+ </section>
+ <section class="sc">
+  <h3>مصادر ومراجع القسم</h3>
+  <div class="chips" id="srcs"></div>
+  <p class="note">الأسعار بالجنيه المصري، ولم أعرض سعرًا إلا إذا وجدته منشورًا في مصدر، واسم المصدر مكتوب تحته (بعضها من 2025 وبعضها من أكتوبر وديسمبر 2026). باقي المنتجات مكتوب عليها «السعر في المتجر» لأن الأسعار تتغير يوميًا؛ اضغط على المنتج لتختار المتجر وترى السعر الحالي، أو استخدم حاسبة المقارنة بالأعلى.</p>
+ </section>
+</main>
 
-  <script src="logos.js"></script>
-  <script src="images.js"></script>
-  <script src="affiliate.js"></script>
-  <script src="script.js"></script>
-  <script>
-window.addEventListener("load", function () {
-  var target = document.querySelector("#products, #grid, main, body");
-  if (!target) return;
-  if (typeof P === "object" && P !== null) {
-    var wrap = document.createElement("div");
-    wrap.id = "shamsa-fallback-catalog";
-    wrap.style.cssText = "padding:16px;margin:16px 0;background:#fff;color:#111;border:1px solid #ddd;border-radius:8px;";
-    Object.keys(P).forEach(function (cat) {
-      var box = document.createElement("div");
-      box.style.marginBottom = "18px";
-      var h = document.createElement("h3");
-      h.textContent = cat;
-      h.style.margin = "0 0 8px 0";
-      box.appendChild(h);
-      var ul = document.createElement("ul");
-      ul.style.cssText = "margin:0;padding-right:20px;";
-      var items = P[cat];
-      if (Array.isArray(items)) {
-        items.forEach(function (it) {
-          var li = document.createElement("li");
-          li.textContent = typeof it === "object" ? (it.name || it.title || JSON.stringify(it)) : it;
-          ul.appendChild(li);
-        });
-      } else if (typeof items === "object" && items !== null) {
-        Object.keys(items).forEach(function (k) {
-          var li = document.createElement("li");
-          li.textContent = k;
-          ul.appendChild(li);
-        });
-      }
-      box.appendChild(ul);
-      wrap.appendChild(box);
-    });
-    if (wrap.children.length > 0) {
-      target.appendChild(wrap);
-    }
-  }
-});
-  </script>
-  
-  
+<section class="sec2" id="guides">
+ <h2>أدلة الشراء</h2>
+ <div class="tips">
+  <div><b>قارن الأسعار</b>افتح المنتج نفسه في أكثر من متجر قبل أن تشتري.</div>
+  <div><b>اقرأ التقييمات</b>انظر إلى آراء المشترين وصورهم الحقيقية.</div>
+  <div><b>راجع الإرجاع</b>تأكد من مدة الاسترجاع وتكلفته قبل الدفع.</div>
+  <div><b>احسب الشحن والجمارك</b>السعر النهائي قد يزيد عند الشراء من خارج بلدك.</div>
+ </div>
+</section>
+
+<div class="brs">
+ <h3>المتصفحات ومحركات البحث</h3>
+ <div class="bs">
+   <a href="https://www.torproject.org" target="_blank" rel="noopener"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#7d4698"/><text x="20" y="26" text-anchor="middle" font-size="18" font-weight="700" fill="#fff" font-family="Cairo,Arial,sans-serif">T</text></svg>Tor</a>
+   <a href="https://www.shodan.io" target="_blank" rel="noopener"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#c8102e"/><text x="20" y="26" text-anchor="middle" font-size="18" font-weight="700" fill="#fff" font-family="Cairo,Arial,sans-serif">S</text></svg>Shodan</a>
+   <a href="https://ahmia.fi" target="_blank" rel="noopener"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#1c1c1c"/><text x="20" y="26" text-anchor="middle" font-size="18" font-weight="700" fill="#fff" font-family="Cairo,Arial,sans-serif">A</text></svg>Ahmia</a>
+   <a href="https://www.mozilla.org/firefox/" target="_blank" rel="noopener"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#ff7139"/><text x="20" y="26" text-anchor="middle" font-size="18" font-weight="700" fill="#fff" font-family="Cairo,Arial,sans-serif">F</text></svg>Firefox</a>
+   <a href="https://duckduckgo.com" target="_blank" rel="noopener"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#de5833"/><text x="20" y="26" text-anchor="middle" font-size="18" font-weight="700" fill="#fff" font-family="Cairo,Arial,sans-serif">D</text></svg>DuckDuckGo</a>
+ </div>
+</div>
+
+<section class="sec2">
+ <h3>التواصل مع المتاجر</h3>
+ <p class="note">الأيقونات الباهتة معناها أنني لم أجد حسابًا رسميًا مؤكدًا. أزرار «تواصل» و«من نحن» تفتح الصفحة الرسمية مباشرة حيث تأكدت من رابطها، وفي غير ذلك تفتح نتائج بحث عنها.</p>
+ <div class="stt" id="stt"></div>
+ <h3 style="margin-top:14px">تطبيقات التواصل</h3>
+ <div id="ca"></div>
+ <h3 style="margin-top:14px">منصات تعلم اللغات والبرمجة والتسويق والأمن السيبراني</h3>
+ <div id="lh"></div>
+</section>
+
+<footer id="contact">
+ <h2>طرق التواصل</h2>
+ <div class="ct">
+   <a href="https://wa.me/201030397650" target="_blank" rel="noopener"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#25d366"/><text x="20" y="26" text-anchor="middle" font-size="18" font-weight="700" fill="#fff" font-family="Cairo,Arial,sans-serif">W</text></svg>واتساب</a>
+   <a href="https://t.me/+201030397650" target="_blank" rel="noopener"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#229ed9"/><text x="20" y="26" text-anchor="middle" font-size="18" font-weight="700" fill="#fff" font-family="Cairo,Arial,sans-serif">T</text></svg>تيليجرام</a>
+   <a href="mailto:ali7000you@gmail.com" target="_blank" rel="noopener"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#ea4335"/><text x="20" y="26" text-anchor="middle" font-size="18" font-weight="700" fill="#fff" font-family="Cairo,Arial,sans-serif">@</text></svg>البريد</a>
+   <a href="https://www.facebook.com/share/1CrdNa5LoR/" target="_blank" rel="noopener"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#1877f2"/><text x="20" y="26" text-anchor="middle" font-size="18" font-weight="700" fill="#fff" font-family="Cairo,Arial,sans-serif">f</text></svg>فيسبوك</a>
+ </div>
+ <div class="copy">Shamsa</div>
+</footer>
+
+<!-- القائمة اليسرى -->
+<button class="tab l" id="tl" type="button">‹ الأقسام</button>
+<aside class="drawer l" id="dl">
+ <div class="dt">Shamsa</div>
+ <div class="lab">الأقسام</div><div id="lP"></div>
+ <div class="lab">مواقع التسوق</div><div id="lS"></div>
+ <div class="lab">السوق المصري</div><div id="lE"></div>
+ <div class="lab">خدمات وأدوات</div><div id="lG"></div><div id="rX"></div>
+</aside>
+
+<!-- القائمة اليمنى -->
+<button class="tab r" id="tr" type="button">التعلم ›</button>
+<aside class="drawer r" id="dr">
+ <div class="dt">Shamsa</div>
+ <div class="lab">أقسام التعلم</div><div id="rG"></div>
+ <div class="lab">جهات تعليمية وصحف وشركات شحن وموردون (اضغط على الجهة لعرض معلوماتها)</div><div id="rI"></div>
+</aside>
+
+<div class="overlay" id="ov"></div>
+<div class="md" id="md"><div class="mc" id="mc"></div></div>
+<div id="gt"></div>
+
+<script src="images.js"></script>
+<script src="script.js"></script>
+<script src="logos.js"></script>
+<script src="affiliate.js"></script>
 </body>
-      </html>
-      
+</html>

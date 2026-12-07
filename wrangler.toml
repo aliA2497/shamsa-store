@@ -1,0 +1,7 @@
+# إعداد نشر الموقع الثابت على Cloudflare Workers (الموقع نفسه)
+name = "shamsa-store70"
+compatibility_date = "2025-01-01"
+
+[assets]
+directory = "./"
+# الملفات المستثناة من النشر مكتوبة في .assetsignore
