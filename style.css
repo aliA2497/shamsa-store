@@ -175,4 +175,19 @@ html.desk .mc{border-radius:18px}
 .cs .best{border-color:var(--teal);background:#e8f8f9;font-weight:700}
 :focus-visible{outline:2px solid var(--teal);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){.drawer,.overlay,.tab{transition:none}html{scroll-behavior:auto}}
+@media (max-width: 768px) {
+  #dk,
+  .dk {
+    position: relative;
+    z-index: 1;
+    max-width: 100%;
+  }
+
+  html,
+  body {
+    max-width: 100%;
+    overflow-x: hidden;
+  }
+     }
+
 
