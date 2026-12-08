@@ -287,11 +287,11 @@ if(cl!=='ar'){
 /* نسخة سطح المكتب: ثانوية. الوضع الافتراضي هو العرض العادي، وعلى الشاشات العريضة جدًا تظهر القائمتان ثابتتين */
 function isD(){return document.documentElement.classList.contains('desk')}
 function layout(){
- document.documentElement.classList.toggle('desk',window.innerWidth>=800);
+ var fm='';try{fm=sessionStorage.getItem('mode')||''}catch(x){}document.documentElement.classList.toggle('desk',fm==='desk'||(fm!=='mob'&&screen.width>=800));
  $('dk').style.display=screen.width>=800?'none':'';
  $('dk').textContent=isD()?'📱 عرض الجوال':'🖥️ عرض سطح المكتب';
  closeAll()}
-$('dk').onclick=function(e){e.stopPropagation();try{localStorage.setItem('mode',isD()?'mob':'desk')}catch(x){}location.reload()};
+$('dk').onclick=function(e){e.stopPropagation();try{sessionStorage.setItem('mode',isD()?'mob':'desk')}catch(x){}location.reload()};
 
 
 function gs(q){return 'https://www.google.com/search?q='+encodeURIComponent(q)}
@@ -457,3 +457,38 @@ function tick(){var now=new Date();CK.forEach(function(c){
  c.d.querySelector('span').textContent=f(h)+':'+f(m)+':'+f(s)})}
 tick();setInterval(tick,1000);
 window.addEventListener('resize',layout);layout();
+
+/* القوائم الجانبية: أقسام منسدلة */
+(function(){
+ ['dl','dr'].forEach(function(id){
+  var d=document.getElementById(id);if(!d)return;
+  var labs=Array.prototype.slice.call(d.querySelectorAll(':scope > .lab'));
+  labs.forEach(function(lab,i){
+   var box=document.createElement('div');box.className='sect';
+   var n=lab.nextSibling;
+   while(n&&!(n.nodeType===1&&n.classList.contains('lab'))){var nx=n.nextSibling;box.appendChild(n);n=nx}
+   lab.parentNode.insertBefore(box,lab.nextSibling);
+   lab.setAttribute('role','button');lab.setAttribute('tabindex','0');
+   if(i>0)lab.classList.add('shut');
+   var t=function(){lab.classList.toggle('shut')};
+   lab.onclick=t;
+   lab.onkeydown=function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();t()}};
+  });
+ });
+})();
+
+/* زرّان واضحان لفتح القائمتين الرئيسيتين */
+(function(){
+ var tops=document.querySelector('.tops');if(!tops)return;
+ var bar=document.createElement('div');bar.className='mbar';
+ var bl=document.createElement('button');bl.type='button';bl.id='mbl';bl.innerHTML='<span>الأقسام</span><i>▾</i>';
+ var br=document.createElement('button');br.type='button';br.id='mbr';br.innerHTML='<span>التعلم</span><i>▾</i>';
+ bl.onclick=function(){document.getElementById('tl').click()};
+ br.onclick=function(){document.getElementById('tr').click()};
+ bar.appendChild(bl);bar.appendChild(br);tops.parentNode.insertBefore(bar,tops);
+ function sync(){var b=document.body;
+  bl.classList.toggle('on',b.classList.contains('oL'));
+  br.classList.toggle('on',b.classList.contains('oR'))}
+ new MutationObserver(sync).observe(document.body,{attributes:true,attributeFilter:['class']});
+ sync();
+})();
