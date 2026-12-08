@@ -2,8 +2,9 @@
 <html lang="ar" dir="rtl">
 <head>
  <script>
-/* إعلانات Monetag: تُحمَّل بعد أول لمس أو تمرير (أو بعد 12 ثانية) حتى لا تغطي الشعار عند الدخول */
-(function(){var Z=[['12445260','https://nap5k.com/tag.min.js'],['12445412','https://al5sm.com/tag.min.js']],done=false;
+/* إعلانات Monetag: تُحمَّل بعد أول لمس أو تمرير (أو بعد 12 ثانية) حتى لا تغطي الشعار عند الدخول *
+(function(){var Z=[['12445260','https://nap5k.com/tag.min.js']];
+
 function go(){if(done)return;done=true;Z.forEach(function(z){var s=document.createElement('script');s.dataset.zone=z[0];s.src=z[1];(document.body||document.documentElement).appendChild(s)})}
 ['scroll','touchstart','click','keydown'].forEach(function(e){window.addEventListener(e,go,{once:true,passive:true})});
 setTimeout(go,12000)})();
