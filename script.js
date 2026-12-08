@@ -7,7 +7,7 @@ var S={
  jum:['جوميا','ج','#f68b1e','https://www.jumia.com.eg','/catalog/?q=']
 };
 /* روابط الأفلييت: ضع كود حسابك لكل متجر هنا، مثال: ame:'&tag=YOURTAG-21' */
-var AFF={};
+var AFF={ame:'&tag=shamsastore70-21'},HM={ame:'/?tag=shamsastore70-21'};function hm(k){return S[k][3]+(HM[k]||'')}
 /* [name, emoji, store, search, price, price source] */
 var PR={
  'HP 15 Laptop':['17,500 – 29,000 ج.م','الوطن'],
@@ -65,7 +65,7 @@ var R=[
 ];
 function $(i){return document.getElementById(i)}
 function el(t,c,h){var e=document.createElement(t);if(c)e.className=c;if(h)e.innerHTML=h;return e}
-function link(t,u){var a=el('a');a.href=u;a.target='_blank';a.rel='noopener';a.textContent=t;return a}
+function link(t,u){var a=el('a');a.href=u;a.target='_blank';a.rel=(u.indexOf('tag=shamsastore70-21')>-1?'sponsored nofollow noopener':'noopener');a.textContent=t;return a}
 
 function acc(box,title,fill,cb){
  var d=el('div','g'),b=el('button','row','<span>'+title+'</span><i>+</i>'),u=el('div','subl');
@@ -95,7 +95,7 @@ Object.keys(S).forEach(function(k){var t=S[k];
   u.appendChild(el('div','sl','تصفّح أقسام '+t[0]));
   var c=el('div','dc');CAT.forEach(function(x){c.appendChild(link(x[0],sl(k,AR[k]?x[2]:x[1])))});u.appendChild(c);
   u.appendChild(el('div','sl','تواصل مع '+t[0]));
-  var w=el('div','dc');SOC[k].forEach(function(x){w.appendChild(link(x[0],x[1]))});w.appendChild(link('زيارة الموقع',t[3]));u.appendChild(w)})});
+  var w=el('div','dc');SOC[k].forEach(function(x){w.appendChild(link(x[0],x[1]))});w.appendChild(link('زيارة الموقع',hm(k)));u.appendChild(w)})});
 
 /* نافذة منبثقة */
 function mo(h){$('mc').innerHTML=h;$('md').classList.add('on')}
@@ -249,7 +249,7 @@ I.forEach(function(g){acc($('rI'),g[0],function(u){g[1].forEach(function(t){
  var b=el('button','inst',t[0]+'<small>'+t[2]+'</small>');b.onclick=function(){info(t)};u.appendChild(b)})})});
 acc($('rX'),'خيارات إضافية',function(u){
  u.appendChild(link('زيارة موقع علي بابا',S.ali[3]));
- Object.keys(S).slice(1).forEach(function(k){u.appendChild(link('زيارة موقع '+S[k][0],S[k][3]))})});
+ Object.keys(S).slice(1).forEach(function(k){u.appendChild(link('زيارة موقع '+S[k][0],hm(k)))})});
 
 /* شعارات منصات التعلم */
 var LL=[['اللغات',[['Duolingo','#58cc02','D','https://www.duolingo.com'],['British Council','#c8102e','BC','https://learnenglish.britishcouncil.org'],['BBC Learning English','#bb1919','BBC','https://www.bbc.co.uk/learningenglish']]],
@@ -330,7 +330,7 @@ $('nc').onclick=function(e){e.preventDefault();
 /* اشترِ الآن */
 $('buy').onclick=function(){
  var h='<button class="x2" onclick="cm()">✕</button><h3>اشترِ الآن من:</h3><div class="mg">';
- Object.keys(S).forEach(function(k){var t=S[k];h+='<a href="'+t[3]+(AFF[k]?'':'')+'" target="_blank" rel="noopener"><i class="av" style="background:'+t[2]+'">'+t[1]+'</i>'+t[0]+'</a>'});
+ Object.keys(S).forEach(function(k){var t=S[k];h+='<a href="'+hm(k)+'" target="_blank" rel="noopener"><i class="av" style="background:'+t[2]+'">'+t[1]+'</i>'+t[0]+'</a>'});
  mo(h+'</div>')};
 
 /* بحث وكلاء وشركات الشحن */
@@ -382,7 +382,7 @@ function show(i,pn){
 
  a.innerHTML='<div class="pe">'+ic(p.n,p.e)+'</div><b>'+p.n+'</b>'+
 
-   (pr?'<span class="pr">'+pr[0]+'</span><span class="src">'+pr[1]+'</span>':'<span class="pr no">السعر في المتجر</span>')+
+   (pr?'<span class="pr">'+pr[0]+'</span><span class="src">'+pr[1]+'</span>':'<span class="pr no">قارن الأسعار ←</span>')+
    (br?'<span class="st"><i class="av" style="background:hsl('+hue(br)+',55%,40%)">'+br.charAt(0).toUpperCase()+'</i>'+br+'</span>':'');
   g.appendChild(a)});
  $('cnt').textContent='عرض '+((pn-1)*PS+1)+'–'+Math.min(pn*PS,tot)+' من '+tot+' منتج';
