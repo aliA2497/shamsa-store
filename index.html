@@ -99,18 +99,55 @@
   <p><strong>شروط الاستخدام:</strong> يعمل الموقع كدليل ومنصة روابط ومعلومات لأغراض تعريفية، والأسعار والتوفر تخضع لتحديثات المتاجر والمنصات الخارجية.</p>
   <p><strong>الإرجاع والاستبدال:</strong> تخضع عمليات الشراء أو الاستفسارات المباشرة أو المرتبطة بمتاجر خارجية لشروط وسياسات كل جهة أو متجر يتم التواصل معه.</p>
 </section>
+<section id="stores-wave" style="max-width:960px;margin:20px auto;padding:12px;">
+  <style>
+    .stores-wave-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+    .store-wave-card{display:flex;flex-direction:column;align-items:center;text-decoration:none;color:#111;background:#fff;border-radius:14px;padding:10px 6px;box-shadow:0 4px 12px rgba(0,0,0,.06)}
+    .wave-box{width:68px;height:68px;border-radius:14px;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:800;font-size:15px;letter-spacing:.3px;box-shadow:0 6px 14px rgba(0,0,0,.12);animation:flagWave 3.2s ease-in-out infinite;transform-origin:left center}
+    .wave-box:nth-child(1){animation-delay:0s}
+    .store-wave-card:nth-child(2) .wave-box{animation-delay:.25s}
+    .store-wave-card:nth-child(3) .wave-box{animation-delay:.5s}
+    .store-wave-card:nth-child(4) .wave-box{animation-delay:.75s}
+    .store-wave-card:nth-child(5) .wave-box{animation-delay:1s}
+    .store-wave-card:nth-child(6) .wave-box{animation-delay:1.25s}
+    .store-wave-name{margin-top:8px;font-size:12px;font-weight:700;text-align:center;line-height:1.3}
+    @keyframes flagWave{
+      0%,100%{transform:perspective(260px) rotateY(0deg) skewY(0deg) translateY(0)}
+      25%{transform:perspective(260px) rotateY(-10deg) skewY(-3deg) translateY(-2px)}
+      50%{transform:perspective(260px) rotateY(0deg) skewY(0deg) translateY(1px)}
+      75%{transform:perspective(260px) rotateY(10deg) skewY(3deg) translateY(-2px)}
+    }
+    @media (prefers-reduced-motion:reduce){.wave-box{animation:none}}
+  </style>
+  <div class="stores-wave-grid">
+    <a class="store-wave-card" href="https://www.amazon.eg/" target="_blank" rel="noopener noreferrer">
+      <div class="wave-box" style="background:linear-gradient(135deg,#131921,#232f3e 65%,#ff9900)">AMZ EG</div>
+      <span class="store-wave-name">أمازون مصر</span>
+    </a>
+    <a class="store-wave-card" href="https://www.amazon.com/" target="_blank" rel="noopener noreferrer">
+      <div class="wave-box" style="background:linear-gradient(135deg,#0f172a,#1e293b 65%,#f59e0b)">AMZ US</div>
+      <span class="store-wave-name">أمازون أمريكا</span>
+    </a>
+    <a class="store-wave-card" href="https://www.noon.com/" target="_blank" rel="noopener noreferrer">
+      <div class="wave-box" style="background:linear-gradient(135deg,#eab308,#facc15 65%,#111827)">NOON</div>
+      <span class="store-wave-name">نون</span>
+    </a>
+    <a class="store-wave-card" href="https://www.jumia.com.eg/" target="_blank" rel="noopener noreferrer">
+      <div class="wave-box" style="background:linear-gradient(135deg,#ea580c,#f97316 65%,#1f2937)">JUMIA</div>
+      <span class="store-wave-name">جوميا</span>
+    </a>
+    <a class="store-wave-card" href="https://www.alibaba.com/" target="_blank" rel="noopener noreferrer">
+      <div class="wave-box" style="background:linear-gradient(135deg,#c2410c,#ea580c 65%,#fb923c)">ALIBABA</div>
+      <span class="store-wave-name">علي بابا</span>
+    </a>
+    <a class="store-wave-card" href="https://www.aliexpress.com/" target="_blank" rel="noopener noreferrer">
+      <div class="wave-box" style="background:linear-gradient(135deg,#be123c,#e11d48 65%,#fb7185)">ALIEXP</div>
+      <span class="store-wave-name">علي إكسبريس</span>
+    </a>
+  </div>
+</section>
 
 
-<footer id="contact">
- <h2>طرق التواصل</h2>
- <div class="ct">
-   <a href="https://wa.me/201030397650" target="_blank" rel="noopener"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#25d366"/><text x="20" y="26" text-anchor="middle" font-size="18" font-weight="700" fill="#fff" font-family="Cairo,Arial,sans-serif">W</text></svg>واتساب</a>
-   <a href="https://t.me/+201030397650" target="_blank" rel="noopener"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#229ed9"/><text x="20" y="26" text-anchor="middle" font-size="18" font-weight="700" fill="#fff" font-family="Cairo,Arial,sans-serif">T</text></svg>تيليجرام</a>
-   <a href="mailto:ali7000you@gmail.com" target="_blank" rel="noopener"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#ea4335"/><text x="20" y="26" text-anchor="middle" font-size="18" font-weight="700" fill="#fff" font-family="Cairo,Arial,sans-serif">@</text></svg>البريد</a>
-   <a href="https://www.facebook.com/share/1CrdNa5LoR/" target="_blank" rel="noopener"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#1877f2"/><text x="20" y="26" text-anchor="middle" font-size="18" font-weight="700" fill="#fff" font-family="Cairo,Arial,sans-serif">f</text></svg>فيسبوك</a>
- </div>
- <div class="copy">Shamsa</div>
-</footer>
 
 <!-- القائمة اليسرى -->
 <button class="tab l" id="tl" type="button">‹ الأقسام</button>
